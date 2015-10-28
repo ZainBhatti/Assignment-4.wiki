@@ -1,4 +1,4 @@
-#DDL
+# DDL(Data Definition Language)
 Data Definition Language (DDL) used to define the structures in a database. DDL statements create, modify, and remove database objects such as tables, indexes, and users. Common DDL statements are CREATE, ALTER, and DROP.
 
 ( CREATE )  to create objects in the database
@@ -13,7 +13,7 @@ Data Definition Language (DDL) used to define the structures in a database. DDL 
 
 ( RENAME ) rename an object
 
-#DML
+# DML(Data Manipulation Language)
 DML is used to retrieve, store, modify, delete, insert and update data in database. DDL is abbreviation of Data Definition Language. It is used to create and modify the structure of database objects in database.
 
 ( SELECT )  retrieve data from the a database
