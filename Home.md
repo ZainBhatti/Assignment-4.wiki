@@ -54,3 +54,7 @@ Insert , Select , Update , Delete etc.
 
 (SET) The SET type stores a list of values.
 A SET is a string object that can have zero or more values.In a SET type, you can choose more than one option to store.A SET type can contain up to 64 items.Each of which must be chosen from a list of values.Multiple set members are separated by commas (',').
+
+##VARCHAR Vs CHAR
+CHAR is used to store character string value of fixed length.The maximum no. of characters the data type can hold is 255 characters.It's 50% faster than VARCHAR.Uses static memory allocation.
+VARCHAR is used to store variable length alphanumeric data.  In Varchar 65,535 characters shared for the row. It's slower than CHAR. Uses dynamic memory allocation.
