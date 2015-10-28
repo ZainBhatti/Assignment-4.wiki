@@ -36,3 +36,21 @@ DML is used to retrieve, store, modify, delete, insert and update data in databa
 Create , Alter , drop and Truncate ARE are DDL Commands. They are called Data Definition since they are used for defining the data. That is the structure of the data is known through these DDL commands.
 DML commands are used for data manipulation. Some of the DML commands
 Insert , Select , Update , Delete etc. 
+
+
+##DataTypes in My SQL
+
+(CHAR) A fixed-length field from 0 to 255 characters long , Fixed-length strings.
+
+(VARCHAR) A fixed-length field from 0 to 255 characters long , Variable-length string.
+
+(TINYTEXT) A string with a maximum length of 255 characters.
+
+(TEXT) A string with a maximum length of 65,535 characters.
+
+(MEDIUMTEXT) A string with a maximum length of 16,777,215 characters.
+
+(LONGTEXT)A string with a maximum length of 4,294,967,295 characters.
+
+(SET) The SET type stores a list of values.
+A SET is a string object that can have zero or more values.In a SET type, you can choose more than one option to store.A SET type can contain up to 64 items.Each of which must be chosen from a list of values.Multiple set members are separated by commas (',').
