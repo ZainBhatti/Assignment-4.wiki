@@ -38,7 +38,7 @@ DML commands are used for data manipulation. Some of the DML commands
 Insert , Select , Update , Delete etc. 
 
 
-##DataTypes in My SQL
+#DataTypes in My SQL
 
 (CHAR) A fixed-length field from 0 to 255 characters long , Fixed-length strings.
 
